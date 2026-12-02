@@ -1,1 +1,3 @@
-# p8105_hw6_mmb2355
+# Homework 6
+
+This is Homework 6. Completion time: 2 hours
