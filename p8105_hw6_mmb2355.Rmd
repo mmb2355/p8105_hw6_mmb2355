@@ -255,5 +255,5 @@ bwt_cv |>
   geom_violin()
 ```
 
-* When looking at my predicted model compared to the other two, Model B (the three-interaction term) had the lowest root mean standard error. Meaning, that model had the best fit out of the three. Additionally, my model was similar to Model A (main effects), but my model had more variance in the upper range.
+* When looking at my predicted model compared to the other two, Model B (the three-interaction term) had the lowest root mean standard error. Meaning, that model had the best fit out of the three. Additionally, my model was similar to Model A (main effects), but my model had less variance in the upper range.
 
